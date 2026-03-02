@@ -1,0 +1,1 @@
+# QR_Text_Encoder
